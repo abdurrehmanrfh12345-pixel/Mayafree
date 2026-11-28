@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="shell_yaad_card_fields">
+        <item>नाम</item>
+        <item>फोन</item>
+        <item>इमेल</item>
+        <item>जन्मदिन</item>
+        <item>लिङ्ग</item>
+        <item>सहर</item>
+        <item>ठेगाना</item>
+        <item>पढाइ</item>
+        <item>हालको कम्पनी</item>
+        <item>हालको पद</item>
+        <item>कुल अनुभव</item>
+        <item>कामको इतिहास</item>
+        <item>सीप</item>
+        <item>प्रमाणपत्र</item>
+        <item>प्रोजेक्ट</item>
+        <item>हालको तलब</item>
+        <item>चाहिएको तलब</item>
+        <item>नोटिस अवधि</item>
+        <item>भाषाहरू</item>
+        <item>परिवार</item>
+        <item>मनपर्ने</item>
+        <item>LinkedIn</item>
+        <item>वेबसाइट</item>
+        <item>आधार</item>
+        <item>प्यान</item>
+        <item>बैंक खाता</item>
+        <item>राहदानी</item>
+    </array>
+</resources>

@@ -1,0 +1,162 @@
+package defpackage;
+
+import java.util.LinkedHashMap;
+
+/* loaded from: classes2.dex */
+public final class UF {
+    public static final q13 b;
+    public static final C6108na c;
+    public static final LinkedHashMap d;
+    public static final UF e;
+    public static final UF f;
+    public static final UF g;
+    public static final UF h;
+    public static final UF i;
+    public static final UF j;
+    public static final UF k;
+    public static final UF l;
+    public static final UF m;
+    public static final UF n;
+    public static final UF o;
+    public static final UF p;
+    public static final UF q;
+    public static final UF r;
+    public static final UF s;
+    public static final UF t;
+    public final String a;
+
+    /* JADX WARN: Type inference failed for: r0v0, types: [q13, java.lang.Object] */
+    static {
+        ?? obj = new Object();
+        b = obj;
+        c = new C6108na(21);
+        d = new LinkedHashMap();
+        q13.e(obj, "SSL_RSA_WITH_NULL_MD5");
+        q13.e(obj, "SSL_RSA_WITH_NULL_SHA");
+        q13.e(obj, "SSL_RSA_EXPORT_WITH_RC4_40_MD5");
+        q13.e(obj, "SSL_RSA_WITH_RC4_128_MD5");
+        q13.e(obj, "SSL_RSA_WITH_RC4_128_SHA");
+        q13.e(obj, "SSL_RSA_EXPORT_WITH_DES40_CBC_SHA");
+        q13.e(obj, "SSL_RSA_WITH_DES_CBC_SHA");
+        e = q13.e(obj, "SSL_RSA_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "SSL_DHE_DSS_EXPORT_WITH_DES40_CBC_SHA");
+        q13.e(obj, "SSL_DHE_DSS_WITH_DES_CBC_SHA");
+        q13.e(obj, "SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "SSL_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA");
+        q13.e(obj, "SSL_DHE_RSA_WITH_DES_CBC_SHA");
+        q13.e(obj, "SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "SSL_DH_anon_EXPORT_WITH_RC4_40_MD5");
+        q13.e(obj, "SSL_DH_anon_WITH_RC4_128_MD5");
+        q13.e(obj, "SSL_DH_anon_EXPORT_WITH_DES40_CBC_SHA");
+        q13.e(obj, "SSL_DH_anon_WITH_DES_CBC_SHA");
+        q13.e(obj, "SSL_DH_anon_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "TLS_KRB5_WITH_DES_CBC_SHA");
+        q13.e(obj, "TLS_KRB5_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "TLS_KRB5_WITH_RC4_128_SHA");
+        q13.e(obj, "TLS_KRB5_WITH_DES_CBC_MD5");
+        q13.e(obj, "TLS_KRB5_WITH_3DES_EDE_CBC_MD5");
+        q13.e(obj, "TLS_KRB5_WITH_RC4_128_MD5");
+        q13.e(obj, "TLS_KRB5_EXPORT_WITH_DES_CBC_40_SHA");
+        q13.e(obj, "TLS_KRB5_EXPORT_WITH_RC4_40_SHA");
+        q13.e(obj, "TLS_KRB5_EXPORT_WITH_DES_CBC_40_MD5");
+        q13.e(obj, "TLS_KRB5_EXPORT_WITH_RC4_40_MD5");
+        f = q13.e(obj, "TLS_RSA_WITH_AES_128_CBC_SHA");
+        q13.e(obj, "TLS_DHE_DSS_WITH_AES_128_CBC_SHA");
+        q13.e(obj, "TLS_DHE_RSA_WITH_AES_128_CBC_SHA");
+        q13.e(obj, "TLS_DH_anon_WITH_AES_128_CBC_SHA");
+        g = q13.e(obj, "TLS_RSA_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_DHE_DSS_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_DHE_RSA_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_DH_anon_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_RSA_WITH_NULL_SHA256");
+        q13.e(obj, "TLS_RSA_WITH_AES_128_CBC_SHA256");
+        q13.e(obj, "TLS_RSA_WITH_AES_256_CBC_SHA256");
+        q13.e(obj, "TLS_DHE_DSS_WITH_AES_128_CBC_SHA256");
+        q13.e(obj, "TLS_RSA_WITH_CAMELLIA_128_CBC_SHA");
+        q13.e(obj, "TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA");
+        q13.e(obj, "TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA");
+        q13.e(obj, "TLS_DHE_RSA_WITH_AES_128_CBC_SHA256");
+        q13.e(obj, "TLS_DHE_DSS_WITH_AES_256_CBC_SHA256");
+        q13.e(obj, "TLS_DHE_RSA_WITH_AES_256_CBC_SHA256");
+        q13.e(obj, "TLS_DH_anon_WITH_AES_128_CBC_SHA256");
+        q13.e(obj, "TLS_DH_anon_WITH_AES_256_CBC_SHA256");
+        q13.e(obj, "TLS_RSA_WITH_CAMELLIA_256_CBC_SHA");
+        q13.e(obj, "TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA");
+        q13.e(obj, "TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA");
+        q13.e(obj, "TLS_PSK_WITH_RC4_128_SHA");
+        q13.e(obj, "TLS_PSK_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "TLS_PSK_WITH_AES_128_CBC_SHA");
+        q13.e(obj, "TLS_PSK_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_RSA_WITH_SEED_CBC_SHA");
+        h = q13.e(obj, "TLS_RSA_WITH_AES_128_GCM_SHA256");
+        i = q13.e(obj, "TLS_RSA_WITH_AES_256_GCM_SHA384");
+        q13.e(obj, "TLS_DHE_RSA_WITH_AES_128_GCM_SHA256");
+        q13.e(obj, "TLS_DHE_RSA_WITH_AES_256_GCM_SHA384");
+        q13.e(obj, "TLS_DHE_DSS_WITH_AES_128_GCM_SHA256");
+        q13.e(obj, "TLS_DHE_DSS_WITH_AES_256_GCM_SHA384");
+        q13.e(obj, "TLS_DH_anon_WITH_AES_128_GCM_SHA256");
+        q13.e(obj, "TLS_DH_anon_WITH_AES_256_GCM_SHA384");
+        q13.e(obj, "TLS_EMPTY_RENEGOTIATION_INFO_SCSV");
+        q13.e(obj, "TLS_FALLBACK_SCSV");
+        q13.e(obj, "TLS_ECDH_ECDSA_WITH_NULL_SHA");
+        q13.e(obj, "TLS_ECDH_ECDSA_WITH_RC4_128_SHA");
+        q13.e(obj, "TLS_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA");
+        q13.e(obj, "TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_ECDHE_ECDSA_WITH_NULL_SHA");
+        q13.e(obj, "TLS_ECDHE_ECDSA_WITH_RC4_128_SHA");
+        q13.e(obj, "TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA");
+        q13.e(obj, "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_ECDH_RSA_WITH_NULL_SHA");
+        q13.e(obj, "TLS_ECDH_RSA_WITH_RC4_128_SHA");
+        q13.e(obj, "TLS_ECDH_RSA_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "TLS_ECDH_RSA_WITH_AES_128_CBC_SHA");
+        q13.e(obj, "TLS_ECDH_RSA_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_ECDHE_RSA_WITH_NULL_SHA");
+        q13.e(obj, "TLS_ECDHE_RSA_WITH_RC4_128_SHA");
+        q13.e(obj, "TLS_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA");
+        j = q13.e(obj, "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA");
+        k = q13.e(obj, "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_ECDH_anon_WITH_NULL_SHA");
+        q13.e(obj, "TLS_ECDH_anon_WITH_RC4_128_SHA");
+        q13.e(obj, "TLS_ECDH_anon_WITH_3DES_EDE_CBC_SHA");
+        q13.e(obj, "TLS_ECDH_anon_WITH_AES_128_CBC_SHA");
+        q13.e(obj, "TLS_ECDH_anon_WITH_AES_256_CBC_SHA");
+        q13.e(obj, "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256");
+        q13.e(obj, "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384");
+        q13.e(obj, "TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA256");
+        q13.e(obj, "TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA384");
+        q13.e(obj, "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256");
+        q13.e(obj, "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384");
+        q13.e(obj, "TLS_ECDH_RSA_WITH_AES_128_CBC_SHA256");
+        q13.e(obj, "TLS_ECDH_RSA_WITH_AES_256_CBC_SHA384");
+        l = q13.e(obj, "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256");
+        m = q13.e(obj, "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384");
+        q13.e(obj, "TLS_ECDH_ECDSA_WITH_AES_128_GCM_SHA256");
+        q13.e(obj, "TLS_ECDH_ECDSA_WITH_AES_256_GCM_SHA384");
+        n = q13.e(obj, "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256");
+        o = q13.e(obj, "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384");
+        q13.e(obj, "TLS_ECDH_RSA_WITH_AES_128_GCM_SHA256");
+        q13.e(obj, "TLS_ECDH_RSA_WITH_AES_256_GCM_SHA384");
+        q13.e(obj, "TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA");
+        q13.e(obj, "TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA");
+        p = q13.e(obj, "TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256");
+        q = q13.e(obj, "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256");
+        q13.e(obj, "TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256");
+        q13.e(obj, "TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256");
+        r = q13.e(obj, "TLS_AES_128_GCM_SHA256");
+        s = q13.e(obj, "TLS_AES_256_GCM_SHA384");
+        t = q13.e(obj, "TLS_CHACHA20_POLY1305_SHA256");
+        q13.e(obj, "TLS_AES_128_CCM_SHA256");
+        q13.e(obj, "TLS_AES_128_CCM_8_SHA256");
+    }
+
+    public UF(String str) {
+        this.a = str;
+    }
+
+    public final String toString() {
+        return this.a;
+    }
+}

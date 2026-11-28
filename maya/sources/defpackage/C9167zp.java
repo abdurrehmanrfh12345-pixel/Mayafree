@@ -1,0 +1,75 @@
+package defpackage;
+
+/* renamed from: zp, reason: case insensitive filesystem */
+/* loaded from: classes.dex */
+public final class C9167zp extends AbstractC8122vd2 implements InterfaceC0959Jf0 {
+    public InterfaceC6168np R;
+    public int S;
+    public final /* synthetic */ C0894Ip T;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C9167zp(C0894Ip c0894Ip, CS cs) {
+        super(2, cs);
+        this.T = c0894Ip;
+    }
+
+    @Override // defpackage.InterfaceC0959Jf0
+    public final Object j(Object obj, Object obj2) {
+        return ((C9167zp) r((CS) obj2, (InterfaceC7329sT) obj)).u(C0589Fq2.a);
+    }
+
+    @Override // defpackage.AbstractC8163vo
+    public final CS r(CS cs, Object obj) {
+        return new C9167zp(this.T, cs);
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:14:0x001e  */
+    /* JADX WARN: Removed duplicated region for block: B:17:0x0041 A[RETURN] */
+    /* JADX WARN: Removed duplicated region for block: B:18:0x003f  */
+    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:15:0x002a -> B:5:0x002d). Please report as a decompilation issue!!! */
+    @Override // defpackage.AbstractC8163vo
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public final Object u(Object obj) {
+        InterfaceC6168np interfaceC6168np;
+        EnumC7579tT enumC7579tT = EnumC7579tT.N;
+        int i = this.S;
+        if (i == 0) {
+            LX2.c(obj);
+            interfaceC6168np = null;
+            if (interfaceC6168np == null) {
+            }
+        } else {
+            if (i != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            interfaceC6168np = this.R;
+            LX2.c(obj);
+            InterfaceC6168np interfaceC6168np2 = (InterfaceC6168np) obj;
+            if (!(interfaceC6168np2 instanceof C4917ip) && !((C4917ip) interfaceC6168np2).a) {
+                return null;
+            }
+            if (interfaceC6168np2 instanceof C5668lp) {
+                interfaceC6168np = interfaceC6168np2;
+            }
+            if (interfaceC6168np == null) {
+                C4181ft c4181ft = this.T.c;
+                this.R = interfaceC6168np;
+                this.S = 1;
+                obj = c4181ft.r(this);
+                if (obj == enumC7579tT) {
+                    return enumC7579tT;
+                }
+                InterfaceC6168np interfaceC6168np22 = (InterfaceC6168np) obj;
+                if (!(interfaceC6168np22 instanceof C4917ip)) {
+                }
+                if (interfaceC6168np22 instanceof C5668lp) {
+                }
+                if (interfaceC6168np == null) {
+                    return interfaceC6168np;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="shell_yaad_card_fields">
+        <item>Naam</item>
+        <item>Phone</item>
+        <item>Email</item>
+        <item>Janamdin</item>
+        <item>Gender</item>
+        <item>Shehar</item>
+        <item>Pata</item>
+        <item>Padhai</item>
+        <item>Abhi ki company</item>
+        <item>Abhi ka role</item>
+        <item>Kul experience</item>
+        <item>Kaam ka itihaas</item>
+        <item>Skills</item>
+        <item>Certificates</item>
+        <item>Projects</item>
+        <item>Abhi ki salary</item>
+        <item>Chahiye salary</item>
+        <item>Notice period</item>
+        <item>Bhashayein</item>
+        <item>Parivaar</item>
+        <item>Pasand</item>
+        <item>LinkedIn</item>
+        <item>Website</item>
+        <item>Aadhaar</item>
+        <item>PAN</item>
+        <item>Bank account</item>
+        <item>Passport</item>
+    </array>
+</resources>

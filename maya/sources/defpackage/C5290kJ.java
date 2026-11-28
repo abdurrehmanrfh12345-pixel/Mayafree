@@ -1,0 +1,31 @@
+package defpackage;
+
+/* renamed from: kJ, reason: case insensitive filesystem */
+/* loaded from: classes.dex */
+public final class C5290kJ extends AbstractC8122vd2 implements InterfaceC0959Jf0 {
+    public final /* synthetic */ C5540lJ R;
+    public final /* synthetic */ FI S;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C5290kJ(C5540lJ c5540lJ, FI fi, CS cs) {
+        super(2, cs);
+        this.R = c5540lJ;
+        this.S = fi;
+    }
+
+    @Override // defpackage.InterfaceC0959Jf0
+    public final Object j(Object obj, Object obj2) {
+        return ((C5290kJ) r((CS) obj2, (InterfaceC7329sT) obj)).u(C0589Fq2.a);
+    }
+
+    @Override // defpackage.AbstractC8163vo
+    public final CS r(CS cs, Object obj) {
+        return new C5290kJ(this.R, this.S, cs);
+    }
+
+    @Override // defpackage.AbstractC8163vo
+    public final Object u(Object obj) {
+        LX2.c(obj);
+        return this.R.k(this.S);
+    }
+}

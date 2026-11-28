@@ -1,0 +1,43 @@
+package defpackage;
+
+/* renamed from: c8, reason: case insensitive filesystem */
+/* loaded from: classes.dex */
+public final class C3241c8 extends AbstractC8122vd2 implements InterfaceC0959Jf0 {
+    public int R;
+    public final /* synthetic */ InterfaceC5592lW S;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C3241c8(C5842mW c5842mW, CS cs) {
+        super(2, cs);
+        this.S = c5842mW;
+    }
+
+    @Override // defpackage.InterfaceC0959Jf0
+    public final Object j(Object obj, Object obj2) {
+        return ((C3241c8) r((CS) obj2, (InterfaceC7329sT) obj)).u(C0589Fq2.a);
+    }
+
+    @Override // defpackage.AbstractC8163vo
+    public final CS r(CS cs, Object obj) {
+        return new C3241c8((C5842mW) this.S, cs);
+    }
+
+    @Override // defpackage.AbstractC8163vo
+    public final Object u(Object obj) {
+        EnumC7579tT enumC7579tT = EnumC7579tT.N;
+        int i = this.R;
+        if (i == 0) {
+            LX2.c(obj);
+            this.R = 1;
+            if (this.S.J(this) == enumC7579tT) {
+                return enumC7579tT;
+            }
+        } else {
+            if (i != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            LX2.c(obj);
+        }
+        return C0589Fq2.a;
+    }
+}

@@ -1,0 +1,327 @@
+package defpackage;
+
+import com.getmaya.android.R;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+
+/* loaded from: classes.dex */
+public abstract class GU1 {
+    public static final C0021Ae2 a = new C0021Ae2(FL1.W);
+    public static final C0021Ae2 b = new C0021Ae2(FL1.X);
+    public static final List c = TK.m("maya.language", "voice_engine.voice", "battery.saver", "battery.wake", "personal.api_key", "theme.colours");
+    public static final List d = TK.m("language", "bhasha", "bhaasha", "zuban", "zubaan", "lang", "english", "angrezi", "hindi", "hinglish", "bangla", "bengali", "urdu", "nepali", "tamil", "telugu", "marathi", "punjabi", "gujarati", "bhojpuri");
+
+    public static String a(String str) {
+        int i;
+        StringBuilder sb = new StringBuilder(str.length());
+        int i2 = 0;
+        while (i2 < str.length()) {
+            char charAt = str.charAt(i2);
+            if (charAt == '%') {
+                int i3 = i2 + 1;
+                while (i3 < str.length() && Character.isDigit(str.charAt(i3))) {
+                    i3++;
+                }
+                if (i3 < str.length() && str.charAt(i3) == '$' && (i = i3 + 1) < str.length() && str.charAt(i) == 's') {
+                    i2 = i3 + 2;
+                }
+            }
+            if (charAt == '\n') {
+                charAt = ' ';
+            }
+            sb.append(charAt);
+            i2++;
+        }
+        return sb.toString();
+    }
+
+    public static ArrayList b(AU1 au1) {
+        ArrayList arrayList = new ArrayList();
+        String str = au1.f;
+        C0021Ae2 c0021Ae2 = b;
+        AU1 au12 = str != null ? (AU1) ((Map) c0021Ae2.getValue()).get(str) : null;
+        int i = 0;
+        while (au12 != null) {
+            int i2 = i + 1;
+            if (i >= 12) {
+                break;
+            }
+            arrayList.add(0, au12);
+            String str2 = au12.f;
+            au12 = str2 != null ? (AU1) ((Map) c0021Ae2.getValue()).get(str2) : null;
+            i = i2;
+        }
+        return arrayList;
+    }
+
+    public static void c(C0556Fi1 c0556Fi1) {
+        C0556Fi1.t(c0556Fi1, "page.settings", "settings", R.string.shell_common_settings, null, null, TQ1.N, TK.m("settings", "setting", "seting", "options", "preferences", "config", "sab settings"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "page.personal", "settings_personal", R.string.settings_core_hub_personal_title, Integer.valueOf(R.string.settings_core_hub_personal_sub), "page.settings", TQ1.O, TK.m("profile", "personal", "meri details", "account", "my details"), null, null, 0, 896);
+        Integer valueOf = Integer.valueOf(R.string.settings_core_hub_maya_sub);
+        TQ1 tq1 = TQ1.P;
+        C0556Fi1.t(c0556Fi1, "page.maya", "settings_maya", R.string.settings_core_hub_maya_title, valueOf, "page.settings", tq1, TK.m("assistant", "maya settings", "assistant settings"), null, null, 0, 896);
+        Integer valueOf2 = Integer.valueOf(R.string.settings_core_hub_voice_engine_sub);
+        TQ1 tq12 = TQ1.Q;
+        C0556Fi1.t(c0556Fi1, "page.voice_engine", "settings_voice_engine", R.string.settings_core_hub_voice_engine_title, valueOf2, "page.settings", tq12, TK.m("voice", "awaaz", "aawaz", "awaj", "aawaj", "bolne wali", "bolne ki awaaz", "voice settings", "engine", "tts", "stt", "sunna", "bolna"), null, null, 0, 896);
+        Integer valueOf3 = Integer.valueOf(R.string.settings_core_hub_secret_sub);
+        TQ1 tq13 = TQ1.R;
+        C0556Fi1.t(c0556Fi1, "page.secret", "settings_secret", R.string.settings_core_hub_secret_title, valueOf3, "page.settings", tq13, TK.m("girlfriend", "gf", "romantic", "secret", "18+", "adult", "intimacy", "pyaar", "love"), "girlfriend_mode", null, 0, 768);
+        C0556Fi1.t(c0556Fi1, "page.skills", "settings_skills", R.string.settings_core_hub_skills_title, Integer.valueOf(R.string.settings_core_hub_skills_sub), "page.settings", TQ1.S, TK.m("skills", "skill", "playbook", "skill store"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.subagents", "settings_subagents", R.string.settings_core_hub_subagents_title, Integer.valueOf(R.string.settings_core_hub_subagents_sub), "page.settings", TQ1.T, TK.m("sub agents", "subagent", "helper", "background agent", "coding model"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.email", "settings_email", R.string.settings_core_hub_email_title, Integer.valueOf(R.string.settings_core_hub_email_sub), "page.settings", TQ1.U, TK.m("email", "mail", "gmail", "smtp", "imap"), null, null, 0, 896);
+        Integer valueOf4 = Integer.valueOf(R.string.settings_core_hub_messages_sub);
+        TQ1 tq14 = TQ1.V;
+        C0556Fi1.t(c0556Fi1, "page.messages", "settings_autoreply", R.string.settings_core_hub_messages_title, valueOf4, "page.settings", tq14, TK.m("messages", "message", "whatsapp", "sms", "auto reply", "msg"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.social", "settings_social", R.string.settings_core_hub_social_title, Integer.valueOf(R.string.settings_core_hub_social_sub), "page.settings", TQ1.W, TK.m("instagram", "insta", "facebook", "social", "post", "story"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.connectors", "settings_connectors", R.string.settings_core_hub_connectors_title, Integer.valueOf(R.string.settings_core_hub_connectors_sub), "page.settings", TQ1.X, TK.m("github", "notion", "telegram", "connect", "accounts", "link account"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.backup", "settings_backup", R.string.settings_core_hub_backup_title, Integer.valueOf(R.string.settings_core_hub_backup_sub), "page.settings", TQ1.Y, TK.m("backup", "restore", "export", "import", "naya phone", "new phone", "data transfer"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.advanced", "advanced", R.string.settings_core_hub_advanced_title, Integer.valueOf(R.string.settings_core_hub_advanced_sub), "page.settings", TQ1.Z, TK.m("advanced", "more settings"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.optional", "settings_optional", R.string.settings_core_hub_optional_title, Integer.valueOf(R.string.settings_core_hub_optional_sub), "page.settings", TQ1.a0, TK.m("optional", "integrations", "optional keys"), null, null, 0, 896);
+        Integer valueOf5 = Integer.valueOf(R.string.settings_core_hub_battery_sub);
+        TQ1 tq15 = TQ1.b0;
+        C0556Fi1.t(c0556Fi1, "page.battery", "settings_battery", R.string.settings_core_hub_battery_title, valueOf5, "page.settings", tq15, TK.m("battery", "power", "saver", "battery bachao", "garam", "heat", "drain", "charge jaldi khatam", "power saving"), "battery_saver", null, 0, 768);
+        C0556Fi1.t(c0556Fi1, "page.theme", "settings_theme", R.string.settings_core_advanced_theme_title, Integer.valueOf(R.string.settings_core_advanced_theme_sub), "page.advanced", TQ1.c0, TK.m("theme", "colour", "color", "rang", "dark mode", "light mode", "font"), null, null, 0, 896);
+        Integer valueOf6 = Integer.valueOf(R.string.settings_core_advanced_appearance_sub);
+        TQ1 tq16 = TQ1.d0;
+        C0556Fi1.t(c0556Fi1, "page.appearance", "settings_appearance", R.string.settings_core_advanced_appearance_title, valueOf6, "page.advanced", tq16, TK.m("appearance", "look", "orb", "orb style", "character", "avatar", "3d", "dikhna"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.behaviour", "settings_behaviour", R.string.settings_core_advanced_behaviour_title, Integer.valueOf(R.string.settings_core_advanced_behaviour_sub), "page.advanced", TQ1.e0, TK.m("behaviour", "behavior"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.typing", "settings_typing", R.string.settings_core_advanced_typing_title, Integer.valueOf(R.string.settings_core_advanced_typing_sub), "page.advanced", TQ1.f0, TK.m("typing", "type"), null, null, 0, 896);
+        Integer valueOf7 = Integer.valueOf(R.string.settings_core_advanced_guardian_sub);
+        TQ1 tq17 = TQ1.g0;
+        C0556Fi1.t(c0556Fi1, "page.guardian", "settings_guardian", R.string.settings_core_advanced_guardian_title, valueOf7, "page.advanced", tq17, TK.m("voice guardian", "awaaz pehchan", "voice lock", "sirf meri awaaz", "voice id"), "voice_guardian", null, 0, 768);
+        Integer valueOf8 = Integer.valueOf(R.string.settings_core_advanced_faces_sub);
+        TQ1 tq18 = TQ1.h0;
+        C0556Fi1.t(c0556Fi1, "page.faces", "settings_faces", R.string.settings_core_advanced_faces_title, valueOf8, "page.advanced", tq18, TK.m("face", "faces", "chehra", "chehre", "face recognition", "pehchan"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.sos", "settings_sos", R.string.settings_core_advanced_sos_title, Integer.valueOf(R.string.settings_core_advanced_sos_sub), "page.advanced", TQ1.i0, TK.m("sos", "emergency", "madad", "help", "siren", "bachao"), "sos_contacts", null, 0, 768);
+        Integer valueOf9 = Integer.valueOf(R.string.settings_core_advanced_touch_guard_sub);
+        TQ1 tq19 = TQ1.j0;
+        C0556Fi1.t(c0556Fi1, "page.touch_guard", "settings_touch_guard", R.string.settings_core_advanced_touch_guard_title, valueOf9, "page.advanced", tq19, TK.m("touch guard", "god mode", "chor", "theft", "anti theft", "phone chori"), "touch_guard", null, 0, 768);
+        Integer valueOf10 = Integer.valueOf(R.string.settings_core_advanced_screen_lock_sub);
+        TQ1 tq110 = TQ1.k0;
+        C0556Fi1.t(c0556Fi1, "page.screen_lock", "settings_screen_lock", R.string.settings_core_advanced_screen_lock_title, valueOf10, "page.advanced", tq110, TK.m("screen lock", "lock screen", "unlock", "phone lock"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.permissions", "permissions", R.string.settings_core_advanced_permissions_title, Integer.valueOf(R.string.settings_core_advanced_permissions_sub), "page.advanced", TQ1.l0, TK.m("permission", "permissions", "anumati", "access", "allow", "ijazat"), null, null, 0, 896);
+        Integer valueOf11 = Integer.valueOf(R.string.settings_core_advanced_events_sub);
+        TQ1 tq111 = TQ1.m0;
+        C0556Fi1.t(c0556Fi1, "page.events", "event_triggers", R.string.settings_core_advanced_events_title, valueOf11, "page.advanced", tq111, TK.m("event", "triggers", "charger", "battery low", "headphone", "earphone", "announcements", "khud batao"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.awareness", "settings_awareness", R.string.settings_core_advanced_awareness_title, Integer.valueOf(R.string.settings_core_advanced_awareness_sub), "page.advanced", TQ1.n0, TK.m("awareness", "selective attention"), null, null, 2, 384);
+        C0556Fi1.t(c0556Fi1, "page.wa_groups", "settings_whatsapp_groups", R.string.settings_safety_messages_groups_title, Integer.valueOf(R.string.settings_safety_messages_groups_subtitle), "page.messages", TQ1.o0, TK.m("groups", "report", "reports", "whatsapp group", "report format"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.face_lock", "settings_face_lock", R.string.settings_safety_flset_title, null, "page.faces", tq18, TK.m("face lock", "app lock", "chehra lock", "lock apps", "face unlock"), "face_lock", null, 0, 768);
+        C0556Fi1.t(c0556Fi1, "page.face_attempts", "settings_face_attempts", R.string.settings_safety_flset_who_tried, Integer.valueOf(R.string.settings_safety_flset_who_tried_sub), "page.face_lock", tq18, TK.m("intruder", "kisne khola", "who tried", "intruder photo"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.app_lock", "settings_app_lock", R.string.settings_safety_applock_title, Integer.valueOf(R.string.settings_safety_applock_hub_sub), "page.settings", tq13, TK.m("app lock", "maya lock", "maya pin", "app pin", "app password", "chat lock", "chat history lock", "fingerprint lock", "maya pe lock", "koi na khole", "lock lagao", "pin lagao"), null, null, 0, 896);
+        C0556Fi1.t(c0556Fi1, "page.lock_credentials", "settings_lock_credentials", R.string.settings_core_adv_unlock_title, null, "page.screen_lock", tq13, TK.m("pattern", "pin", "password", "unlock", "phone unlock"), "screen_lock", null, 0, 768);
+        TQ1 tq112 = TQ1.p0;
+        C0556Fi1.t(c0556Fi1, "page.key_setup", "key_setup", R.string.shell_app_title_gemini_key, null, "page.personal", tq112, TK.m("gemini key", "key kaise banaye", "key guide", "new key"), null, null, 0, 896);
+        Integer valueOf12 = Integer.valueOf(R.string.settings_core_adv_decision_log_sub);
+        TQ1 tq113 = TQ1.q0;
+        C0556Fi1.t(c0556Fi1, "page.decision_log", "awareness_log", R.string.settings_core_adv_decision_log_title, valueOf12, "page.awareness", tq113, null, null, null, 2, 448);
+        C0556Fi1.t(c0556Fi1, "menu.home", "home", R.string.shell_common_home, null, null, TQ1.r0, TK.m("home", "main screen", "ghar"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "menu.chat", "chat", R.string.shell_common_chat, null, null, tq14, TK.m("chat", "chats", "baatein", "type karke baat"), null, null, 0, 920);
+        TQ1 tq114 = TQ1.G0;
+        C0556Fi1.t(c0556Fi1, "menu.memories", "yaadein", R.string.shell_common_memories, null, null, tq114, TK.m("memories", "memory", "yaadein", "yaad", "yaadon"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "menu.scanner", "scanner", R.string.shell_app_title_scanner, null, null, TQ1.H0, TK.m("scanner", "scan", "camera", "dekho"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "menu.maya_home", "maya_home", R.string.shell_app_maya_home, null, null, TQ1.s0, TK.m("smart home", "light", "fan", "switch", "devices", "ghar ke devices", "ac", "bulb"), null, null, 0, 920);
+        TQ1 tq115 = TQ1.t0;
+        EnumC2336Wl2 enumC2336Wl2 = EnumC2336Wl2.O;
+        C0556Fi1.t(c0556Fi1, "menu.markets", "markets", R.string.shell_app_markets, null, null, tq115, TK.m("stock", "stocks", "share market", "trading", "nifty", "sensex", "crypto", "watchlist"), null, enumC2336Wl2, 0, 664);
+        C0556Fi1.t(c0556Fi1, "menu.marketing", "marketing", R.string.shell_app_marketing, null, null, TQ1.u0, TK.m("business", "leads", "ads", "content calendar", "trends", "weekly numbers"), null, enumC2336Wl2, 0, 664);
+        C0556Fi1.t(c0556Fi1, "menu.documents", "documents", R.string.shell_app_documents, null, null, tq113, TK.m("documents", "docs", "pdf", "files", "resume", "file"), null, null, 0, 920);
+        TQ1 tq116 = TQ1.v0;
+        C0556Fi1.t(c0556Fi1, "menu.pictures", "my_pictures", R.string.toolsui_images_menu, null, null, tq116, TK.m("photos", "pictures", "images", "tasveer", "photo", "image"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "menu.coding", "code_projects", R.string.shell_app_coding, null, null, TQ1.w0, TK.m("code", "coding", "website", "app banana", "project", "projects"), null, enumC2336Wl2, 0, 664);
+        TQ1 tq117 = TQ1.x0;
+        C0556Fi1.t(c0556Fi1, "menu.terminal", "terminal", R.string.toolsui_term_title, null, null, tq117, TK.m("terminal", "termux", "shell", "command", "linux"), null, null, 0, 920);
+        TQ1 tq118 = TQ1.y0;
+        C0556Fi1.t(c0556Fi1, "menu.games", "games", R.string.toolsui_games_title, null, null, tq118, TK.m("games", "game", "khel", "game zone", "play", "khelna"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "menu.chess", "chess", R.string.toolsui_chess_title, null, "menu.games", tq118, TK.m("chess", "shatranj"), null, enumC2336Wl2, 0, 648);
+        C0556Fi1.t(c0556Fi1, "menu.ludo", "ludo", R.string.toolsui_ludo_title, null, "menu.games", tq118, AbstractC4716i03.g("ludo"), null, enumC2336Wl2, 0, 648);
+        C0556Fi1.t(c0556Fi1, "menu.carrom", "carrom", R.string.toolsui_carrom_title, null, "menu.games", tq118, TK.m("carrom", "carom"), null, enumC2336Wl2, 0, 648);
+        C0556Fi1.t(c0556Fi1, "menu.snakes", "snakes", R.string.toolsui_snakes_title, null, "menu.games", tq118, TK.m("snake", "ladder", "saanp seedhi", "sanp sidi", "snakes"), null, enumC2336Wl2, 0, 648);
+        TQ1 tq119 = TQ1.R0;
+        C0556Fi1.t(c0556Fi1, "menu.friends", "play_friends", R.string.toolsui_play_friends_title, null, "menu.games", tq119, TK.m("friends", "dost", "multiplayer", "invite", "online game"), null, enumC2336Wl2, 0, 648);
+        TQ1 tq120 = TQ1.A0;
+        C0556Fi1.t(c0556Fi1, "menu.accessibility", "settings_accessibility", R.string.a11y_menu, null, null, tq120, TK.m("accessibility", "a11y", "suvidha", "screen control", "paytm", "tap karna"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "menu.rules", "maya_rules", R.string.shell_app_maya_rules, null, null, TQ1.B0, TK.m("rules", "niyam", "instructions", "rule"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "menu.pc", "pc_hub", R.string.shell_app_pc_phone, null, null, TQ1.C0, TK.m("pc", "computer", "laptop", "desktop", "qr", "pc link"), null, enumC2336Wl2, 0, 664);
+        C0556Fi1.t(c0556Fi1, "menu.privacy", "privacy", R.string.shell_app_privacy, null, null, tq110, TK.m("privacy", "policy", "privacy policy"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "menu.about", "about", R.string.shell_app_about, null, null, TQ1.D0, TK.m("about", "version", "app info", "kaunsa version"), null, null, 0, 920);
+        C0556Fi1.t(c0556Fi1, "menu.upgrade", "license", R.string.shell_app_upgrade, null, null, TQ1.E0, TK.m("upgrade", "licence", "license", "plan", "buy", "kharido", "activate", "pro max", "subscription", "update", "naya version", "app update", "payment", "premium", "paid"), null, null, 0, 920);
+        TQ1 tq121 = TQ1.F0;
+        C0556Fi1.t(c0556Fi1, "menu.notifications", "notices", R.string.shell_common_notifications, null, null, tq121, TK.m("notices", "notice", "notification", "notifications", "inbox", "bell", "suchna", "khabar", "announcements"), null, null, 0, 920);
+        C0556Fi1.y(c0556Fi1, "personal.name", "page.personal", R.string.settings_core_personal_name_title, Integer.valueOf(R.string.settings_core_personal_name_sub), null, null, TK.m("mera naam", "my name", "user name", "naam", "dost"), "user_name", null, null, 1840);
+        C0556Fi1.y(c0556Fi1, "personal.gender", "page.personal", R.string.settings_core_personal_gender_title, Integer.valueOf(R.string.settings_core_personal_gender_sub), null, null, TK.m("gender", "ling", "ladka", "ladki", "male", "female"), "user_gender", null, null, 1840);
+        C0556Fi1.y(c0556Fi1, "personal.phone", "page.personal", R.string.settings_core_personal_phone_title, Integer.valueOf(R.string.settings_core_personal_phone_sub), null, TQ1.I0, TK.m("phone number", "mobile number", "number", "mobile"), null, null, null, 1936);
+        C0556Fi1.y(c0556Fi1, "personal.music", "page.personal", R.string.settings_core_personal_music_title, Integer.valueOf(R.string.settings_core_personal_music_sub), null, TQ1.J0, TK.m("gaana", "gana", "song", "spotify", "youtube music", "music app"), "music", null, null, 1808);
+        C0556Fi1.y(c0556Fi1, "personal.api_key", "page.personal", R.string.settings_core_personal_key_title, Integer.valueOf(R.string.settings_core_personal_key_sub), null, tq112, TK.m("api key", "gemini", "key", "chabi", "chaabi", "chaabhi", "token", "google key"), "api_keys", null, null, 1808);
+        Integer valueOf13 = Integer.valueOf(R.string.settings_core_personal_yt_sub);
+        TQ1 tq122 = TQ1.N0;
+        C0556Fi1.y(c0556Fi1, "personal.youtube", "page.personal", R.string.settings_core_search_t_youtube, valueOf13, null, tq122, TK.m("youtube", "channel", "youtube key", "yt"), null, null, null, 1936);
+        Integer valueOf14 = Integer.valueOf(R.string.settings_core_maya_name_sub);
+        List m = TK.m("rename", "naam badlo", "maya ka naam", "tumhara naam", "assistant name");
+        EnumC2336Wl2 enumC2336Wl22 = EnumC2336Wl2.P;
+        C0556Fi1.y(c0556Fi1, "maya.name", "page.maya", R.string.settings_core_maya_name_title, valueOf14, null, tq1, m, "assistant_name", enumC2336Wl22, null, 1552);
+        C0556Fi1.y(c0556Fi1, "maya.persona", "page.maya", R.string.settings_core_maya_persona_title, Integer.valueOf(R.string.settings_core_maya_persona_sub), null, tq16, TK.m("persona", "character", "jarvis", "friday", "venom", "vibe"), "default_persona", null, null, 1808);
+        C0556Fi1.y(c0556Fi1, "maya.memory", "page.maya", R.string.settings_core_maya_memory_title, Integer.valueOf(R.string.settings_core_maya_memory_sub), null, tq114, TK.m("memory", "yaad", "yaaddasht", "yaad rakhna"), null, null, null, 1936);
+        C0556Fi1.y(c0556Fi1, "maya.memory_auto", "page.maya", R.string.settings_core_maya_memory_auto, null, AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_maya_memory_title)), tq114, TK.m("auto save", "khud yaad rakhna", "apne aap yaad"), "memory_auto_save", null, null, 1800);
+        C0556Fi1.y(c0556Fi1, "maya.reels_auto", "page.maya", R.string.settings_core_maya_reels_toggle, Integer.valueOf(R.string.settings_core_maya_reels_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_maya_reels_title)), tq122, TK.m("reels", "instagram", "auto scroll", "insta reels"), "reels_auto_scroll", null, EnumC4949ix0.R, 768);
+        Integer valueOf15 = Integer.valueOf(R.string.settings_core_maya_language_sub);
+        TQ1 tq123 = TQ1.K0;
+        C0556Fi1.y(c0556Fi1, "maya.language", "page.maya", R.string.settings_core_maya_language_title, valueOf15, null, tq123, d, "language", null, null, 1808);
+        C0556Fi1.y(c0556Fi1, "maya.auto_update", "page.maya", R.string.settings_core_maya_updates_toggle, Integer.valueOf(R.string.settings_core_maya_updates_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_maya_updates_title)), TQ1.O0, TK.m("update", "auto update", "naya version", "download update"), "auto_update", null, EnumC4949ix0.Q, 768);
+        Integer valueOf16 = Integer.valueOf(R.string.settings_core_maya_call_sub);
+        TQ1 tq124 = TQ1.L0;
+        C0556Fi1.y(c0556Fi1, "maya.calls", "page.maya", R.string.settings_core_maya_call_title, valueOf16, null, tq124, TK.m("call", "calls", "phone call", "caller", "call aaye"), null, null, null, 1936);
+        C0556Fi1.y(c0556Fi1, "maya.call_announce", "page.maya", R.string.settings_core_maya_call_announce, null, AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_maya_call_title)), tq124, TK.m("caller name", "call batao", "kaun call kar raha"), "call_announce", null, EnumC4949ix0.N, 776);
+        TQ1 tq125 = TQ1.S0;
+        C0556Fi1.y(c0556Fi1, "maya.call_speaker", "page.maya", R.string.settings_core_maya_call_speaker, null, null, tq125, TK.m("loudspeaker", "speaker", "call speaker"), "call_speaker", null, EnumC4949ix0.O, 792);
+        C0556Fi1.y(c0556Fi1, "maya.dial_speaker", "page.maya", R.string.settings_core_maya_call_dial_speaker, null, null, tq125, TK.m("loudspeaker", "speaker", "call lagana", "dial"), null, null, EnumC4949ix0.P, 920);
+        C0556Fi1.y(c0556Fi1, "maya.driving", "page.maya", R.string.settings_core_maya_driving_toggle, Integer.valueOf(R.string.settings_core_maya_driving_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_maya_driving_title)), TQ1.M0, TK.m("driving", "gaadi", "car", "bike", "drive"), "driving_mode", enumC2336Wl2, null, 1536);
+        C0556Fi1.y(c0556Fi1, "voice_engine.mode", "page.voice_engine", R.string.settings_voice_engine_title, null, AbstractC4716i03.g(Integer.valueOf(R.string.settings_voice_engine_normal)), tq12, TK.m("normal", "engine mode", "voice mode"), null, null, null, 1928);
+        C0556Fi1.y(c0556Fi1, "voice_engine.agentic", "page.voice_engine", R.string.settings_voice_engine_agentic, null, null, tq12, TK.m("agentic", "advanced agentic", "llm", "deepseek", "claude", "openrouter"), "voice_engine", enumC2336Wl2, null, 1560);
+        C0556Fi1.y(c0556Fi1, "voice_engine.voice", "page.voice_engine", R.string.settings_core_voicepick_title, Integer.valueOf(R.string.settings_core_voicepick_sub), null, tq12, TK.m("awaaz", "aawaz", "awaj", "awaz", "voice", "bolne wali awaaz", "ladki ki awaaz", "sweet voice", "voice badlo", "awaaz badlo"), "voice", null, null, 1808);
+        C0556Fi1.y(c0556Fi1, "voice_engine.normal_mode", "page.voice_engine", R.string.settings_voice_normal_title, null, null, tq12, TK.m("normal mode", "live model"), null, null, null, 1944);
+        C0556Fi1.y(c0556Fi1, "voice_engine.swift", "page.voice_engine", R.string.settings_voice_normal_swift, Integer.valueOf(R.string.settings_voice_normal_swift_note), null, tq12, TK.m("swift", "fast", "tez"), null, null, null, 1936);
+        C0556Fi1.y(c0556Fi1, "voice_engine.soul", "page.voice_engine", R.string.settings_voice_normal_soul, Integer.valueOf(R.string.settings_voice_normal_soul_note), null, tq12, TK.m("soul", "emotion", "emotions", "conversation mode", "jazbaat"), "conversation_mode", enumC2336Wl22, null, 1552);
+        C0556Fi1.y(c0556Fi1, "voice_engine.mind", "page.voice_engine", R.string.settings_voice_normal_mind, Integer.valueOf(R.string.settings_voice_normal_mind_note), null, tq12, TK.m("mind", "smart", "dimaag"), null, null, null, 1936);
+        C0556Fi1.y(c0556Fi1, "voice_engine.affective", "page.voice_engine", R.string.settings_voice_normal_affective, null, null, tq12, TK.m("emotion", "affective", "feelings", "bhavna"), null, null, null, 1944);
+        C0556Fi1.y(c0556Fi1, "voice_engine.brain", "page.voice_engine", R.string.settings_voice_brain_title, null, null, tq12, TK.m("brain", "dimaag", "llm", "model", "openrouter", "deepseek", "claude", "gpt"), null, null, null, 1944);
+        C0556Fi1.y(c0556Fi1, "voice_engine.thinking", "page.voice_engine", R.string.settings_voice_brain_think, null, null, tq12, TK.m("thinking", "think", "sochna", "reasoning"), null, null, null, 1944);
+        TQ1 tq126 = TQ1.P0;
+        C0556Fi1.y(c0556Fi1, "voice_engine.ears", "page.voice_engine", R.string.settings_voice_ears_title, null, null, tq126, TK.m("stt", "kaan", "sunna", "deepgram", "hunter stt", "speech to text", "transcribe"), null, null, null, 1944);
+        C0556Fi1.y(c0556Fi1, "voice_engine.mouth", "page.voice_engine", R.string.settings_voice_mouth_title, null, null, tq125, TK.m("tts", "bolna", "hunter tts", "text to speech", "ultra voice", "reading voice"), null, null, null, 1944);
+        C0556Fi1.y(c0556Fi1, "secret.gf", "page.secret", R.string.settings_core_secret_gf_title, Integer.valueOf(R.string.settings_core_secret_gf_sub), null, null, TK.m("girlfriend", "gf", "relationship", "kareeb"), "girlfriend_mode", null, null, 1840);
+        C0556Fi1.y(c0556Fi1, "secret.friendly", "page.secret", R.string.settings_core_secret_level_friendly, null, null, null, TK.m("friendly", "dost", "friend"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "secret.romantic", "page.secret", R.string.settings_core_secret_level_romantic, null, null, null, TK.m("romantic", "romance", "pyaar", "flirt"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "secret.intense", "page.secret", R.string.settings_core_secret_level_intense_18, null, null, null, TK.m("intense", "18+", "adult", "18 plus"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "secret.levels", "page.secret", R.string.settings_core_secret_levels_title, Integer.valueOf(R.string.settings_core_secret_levels_sub), null, null, null, null, null, null, 2032);
+        C0556Fi1.y(c0556Fi1, "skills.installed", "page.skills", R.string.settings_safety_skills_installed_title, null, null, null, TK.m("installed", "my skills"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "skills.store", "page.skills", R.string.settings_safety_skills_store_title, null, null, null, TK.m("store", "download skill", "new skill"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "subagents.brain", "page.subagents", R.string.settings_voice_subagents_title, null, null, null, TK.m("model", "api key", "background agent", "coding model", "agent"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "email.send_as", "page.email", R.string.settings_safety_email_send_as_title, null, null, null, TK.m("from address", "gmail", "app password", "email address", "sender"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "email.signature", "page.email", R.string.settings_safety_email_signature_title, Integer.valueOf(R.string.settings_safety_email_signature_subtitle), null, null, TK.m("signature", "sign"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "email.server", "page.email", R.string.settings_safety_email_server_title, Integer.valueOf(R.string.settings_safety_email_server_subtitle), null, null, TK.m("smtp", "imap", "server", "domain", "port"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "messages.alerts", "page.messages", R.string.settings_safety_messages_tell_me, Integer.valueOf(R.string.settings_safety_messages_alerts_subtitle), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_messages_alerts_title)), tq121, TK.m("notification", "notifications", "alert", "message aaye to batao", "suchna", "message alerts"), "message_alerts", null, EnumC4949ix0.S, 768);
+        C0556Fi1.y(c0556Fi1, "messages.announce_apps", "page.messages", R.string.settings_safety_messages_announce_title, Integer.valueOf(R.string.settings_safety_messages_announce_subtitle), null, tq111, TK.m("apps", "notification apps", "kaunse apps", "app notifications"), null, null, null, 1936);
+        C0556Fi1.y(c0556Fi1, "messages.autoreply", "page.messages", R.string.settings_safety_autoreply_title, Integer.valueOf(R.string.settings_safety_autoreply_subtitle), null, null, TK.m("auto reply", "autoreply", "whatsapp reply", "jawab", "reply"), "whatsapp_autoreply", enumC2336Wl2, null, 1584);
+        C0556Fi1.y(c0556Fi1, "autoreply.enable", "page.messages", R.string.settings_safety_autoreply_enable, null, null, null, TK.m("auto reply on", "reply karo"), null, enumC2336Wl2, null, 1720);
+        C0556Fi1.y(c0556Fi1, "autoreply.only_asleep", "page.messages", R.string.settings_safety_autoreply_only_asleep, null, null, null, TK.m("so rahi", "asleep", "sleep"), null, enumC2336Wl2, null, 1720);
+        C0556Fi1.y(c0556Fi1, "autoreply.volume", "page.messages", R.string.settings_safety_autoreply_volume_label, null, null, null, TK.m("limit", "kitne reply", "per day"), null, enumC2336Wl2, null, 1720);
+        C0556Fi1.y(c0556Fi1, "autoreply.how", "page.messages", R.string.settings_safety_autoreply_how_title, Integer.valueOf(R.string.settings_safety_autoreply_how_subtitle), null, null, null, null, enumC2336Wl2, null, 1776);
+        C0556Fi1.y(c0556Fi1, "autoreply.chats", "page.messages", R.string.settings_safety_autoreply_chats_title, Integer.valueOf(R.string.settings_safety_autoreply_chats_subtitle), null, null, TK.m("chats", "contacts", "kisko reply"), null, enumC2336Wl2, null, 1712);
+        C0556Fi1.y(c0556Fi1, "autoreply.log", "page.messages", R.string.settings_safety_autoreply_log_title, null, null, null, TK.m("log", "history", "kya bheja"), null, enumC2336Wl2, null, 1720);
+        C0556Fi1.y(c0556Fi1, "autoreply.support", "page.messages", R.string.settings_safety_autoreply_support_title, Integer.valueOf(R.string.settings_safety_autoreply_support_subtitle), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_autoreply_support_toggle)), null, TK.m("customer", "support", "customers", "business"), null, enumC2336Wl2, null, 1696);
+        C0556Fi1.y(c0556Fi1, "autoreply.strangers", "page.messages", R.string.settings_safety_autoreply_strangers_toggle, null, null, null, TK.m("unknown", "anjaan", "strangers", "contacts me nahi"), null, enumC2336Wl2, null, 1720);
+        C0556Fi1.y(c0556Fi1, "wagroups.groups", "page.wa_groups", R.string.settings_safety_wagroups_groups_title, Integer.valueOf(R.string.settings_safety_wagroups_groups_subtitle), null, null, TK.m("whatsapp groups", "group"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "wagroups.formats", "page.wa_groups", R.string.settings_safety_wagroups_formats_title, null, null, null, TK.m("report format", "template"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "social.handle", "page.social", R.string.settings_safety_social_handle_title, Integer.valueOf(R.string.settings_safety_social_handle_subtitle), null, null, TK.m("handle", "username", "insta id"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "social.platform", "page.social", R.string.settings_safety_social_platform_title, Integer.valueOf(R.string.settings_safety_social_platform_subtitle), null, null, TK.m("instagram", "facebook", "platform"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "social.tone", "page.social", R.string.settings_safety_social_tone_title, Integer.valueOf(R.string.settings_safety_social_tone_subtitle), null, null, TK.m("caption", "tone", "andaaz", "style"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "social.daily", "page.social", R.string.settings_safety_social_daily_title, Integer.valueOf(R.string.settings_safety_social_daily_subtitle), null, null, TK.m("daily story", "quote", "poster", "roz ki story"), "daily_story", null, null, 1840);
+        C0556Fi1.y(c0556Fi1, "social.autopost", "page.social", R.string.settings_safety_social_autopost_toggle, Integer.valueOf(R.string.settings_safety_social_autopost_subtitle), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_social_autopost_title)), null, TK.m("auto post", "autopost", "khud post"), null, null, null, 1952);
+        C0556Fi1.y(c0556Fi1, "social.scheduled", "page.social", R.string.settings_safety_social_scheduled_title, Integer.valueOf(R.string.settings_safety_social_scheduled_subtitle), null, null, TK.m("schedule", "scheduled", "later post"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "social.uses", "page.social", R.string.settings_safety_social_uses_title, Integer.valueOf(R.string.settings_safety_social_uses_subtitle), null, null, TK.m("ideas", "story ideas"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "backup.what", "page.backup", R.string.settings_safety_backup_what_title, Integer.valueOf(R.string.settings_safety_backup_what_subtitle), null, null, null, null, null, null, 2032);
+        C0556Fi1.y(c0556Fi1, "backup.export", "page.backup", R.string.settings_safety_backup_export_title, Integer.valueOf(R.string.settings_safety_backup_export_subtitle), null, null, TK.m("export", "save copy", "copy banao"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "backup.restore", "page.backup", R.string.settings_safety_backup_restore_title, Integer.valueOf(R.string.settings_safety_backup_restore_subtitle), null, null, TK.m("restore", "import", "wapas lao", "purana data"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "optional.maps", "page.optional", R.string.settings_core_optional_maps_title, Integer.valueOf(R.string.settings_core_optional_maps_sub), null, null, TK.m("maps", "google maps", "places", "raasta", "directions"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "optional.search", "page.optional", R.string.settings_core_optional_search_title, Integer.valueOf(R.string.settings_core_optional_search_sub), null, null, TK.m("tavily", "brave", "serp", "search key", "deep research", "web search"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "optional.images", "page.optional", R.string.settings_core_optional_image_title, Integer.valueOf(R.string.settings_core_optional_image_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_voice_images_title)), null, TK.m("image", "photo", "poster", "ai image", "tasveer banao"), "image_providers", null, null, 1824);
+        C0556Fi1.y(c0556Fi1, "battery.saver", "page.battery", R.string.settings_core_hub_battery_title, valueOf5, null, null, TK.m("battery saver on", "saver on", "power saver"), "battery_saver", null, null, 1840);
+        C0556Fi1.y(c0556Fi1, "battery.keep", "page.battery", R.string.settings_core_battery_keep_title, Integer.valueOf(R.string.settings_core_battery_keep_sub), null, null, null, null, null, null, 2032);
+        C0556Fi1.y(c0556Fi1, "battery.wake", "page.battery", R.string.settings_core_battery_wake_label, null, null, null, TK.m("hey maya", "wake word", "wakeword", "hotword", "jagana", "sunta rahe", "hey maya band"), "battery_saver_wake_word", null, null, 1848);
+        C0556Fi1.y(c0556Fi1, "battery.screen", "page.battery", R.string.settings_core_battery_screen_label, null, null, null, TK.m("screen awareness", "screen samajh"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "battery.guardian", "page.battery", R.string.settings_core_battery_guardian_label, null, null, null, AbstractC4716i03.g("guardian battery"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "battery.character", "page.battery", R.string.settings_core_battery_character_label, null, null, null, TK.m("3d character", "character battery"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "battery.changes", "page.battery", R.string.settings_core_battery_changes_title, Integer.valueOf(R.string.settings_core_battery_changes_sub), null, null, null, null, null, null, 2032);
+        C0556Fi1.y(c0556Fi1, "theme.colours", "page.theme", R.string.settings_core_theme_title, Integer.valueOf(R.string.settings_core_theme_sub), null, null, TK.m("colour", "color", "rang", "palette", "clay day", "clay navy", "dark", "light", "dark mode", "light mode", "night mode"), "theme", null, null, 1840);
+        C0556Fi1.y(c0556Fi1, "theme.text", "page.theme", R.string.settings_core_theme_text_title, Integer.valueOf(R.string.settings_core_theme_text_sub), null, null, TK.m("font", "text size", "akshar", "bada text", "chhota text", "font size", "letters"), "text_size", null, null, 1840);
+        C0556Fi1.y(c0556Fi1, "theme.surfaces", "page.theme", R.string.settings_core_theme_surfaces_title, Integer.valueOf(R.string.settings_core_theme_surfaces_sub), null, null, TK.m("cards", "menus", "style", "clay", "flat"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "theme.helper_emoji", "page.theme", R.string.shell_agents_pick_title, null, null, null, TK.m("emoji", "helper", "agent avatar"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "appearance.look", "page.appearance", R.string.settings_core_adv_look_title, Integer.valueOf(R.string.settings_core_adv_look_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_adv_orb_label)), null, TK.m("orb", "look", "dikhna", "home pe kya dikhe"), null, null, null, 1952);
+        C0556Fi1.y(c0556Fi1, "appearance.character", "page.appearance", R.string.settings_core_adv_3d_label, null, null, null, TK.m("3d", "character", "avatar", "model", "ladki"), null, enumC2336Wl2, null, 1720);
+        C0556Fi1.y(c0556Fi1, "appearance.overlay", "page.appearance", R.string.settings_core_adv_overlay_label, null, null, null, TK.m("home screen", "over apps", "overlay", "floating character", "doosre apps ke upar"), null, enumC2336Wl2, null, 1720);
+        C0556Fi1.y(c0556Fi1, "appearance.hud_ring", "page.appearance", R.string.settings_core_orb_hud_ring, Integer.valueOf(R.string.settings_core_orb_hud_ring_sub), null, null, TK.m("hud", "ring", "red hud"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "appearance.wallpaper", "page.appearance", R.string.settings_core_adv_wallpaper_title, Integer.valueOf(R.string.settings_core_adv_wallpaper_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_adv_wallpaper_set_title)), null, TK.m("wallpaper", "home screen", "live wallpaper", "background"), null, null, null, 1952);
+        C0556Fi1.y(c0556Fi1, "behaviour.onscreen", "page.behaviour", R.string.settings_core_adv_onscreen_title, Integer.valueOf(R.string.settings_core_adv_onscreen_sub), null, null, null, null, null, null, 2032);
+        TQ1 tq127 = TQ1.Q0;
+        C0556Fi1.y(c0556Fi1, "behaviour.floating_orb", "page.behaviour", R.string.settings_core_adv_floating_label, null, null, tq127, TK.m("bubble", "floating", "orb bubble", "overlay"), "floating_orb", null, EnumC4949ix0.T, 792);
+        C0556Fi1.y(c0556Fi1, "behaviour.edge_glow", "page.behaviour", R.string.settings_core_adv_edge_glow_label, Integer.valueOf(R.string.settings_core_adv_edge_glow_sub), null, null, TK.m("glow", "border light", "neon", "chamak", "frame"), "edge_glow", null, EnumC4949ix0.U, 816);
+        C0556Fi1.y(c0556Fi1, "behaviour.audio", "page.behaviour", R.string.settings_core_adv_audio_title, Integer.valueOf(R.string.settings_core_adv_audio_sub), null, tq12, null, null, null, null, 2000);
+        C0556Fi1.y(c0556Fi1, "behaviour.media_mode", "page.behaviour", R.string.settings_core_adv_media_label, null, null, tq12, TK.m("recording", "screen recording", "media", "echo", "screen share"), "recording_mode", null, EnumC4949ix0.V, 792);
+        C0556Fi1.y(c0556Fi1, "behaviour.start_on_boot", "page.behaviour", R.string.settings_core_adv_boot_label, Integer.valueOf(R.string.settings_core_adv_boot_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_adv_startup_title)), tq15, TK.m("boot", "restart", "phone on", "auto start", "startup"), "start_on_boot", null, EnumC4949ix0.W, 768);
+        C0556Fi1.y(c0556Fi1, "behaviour.terminal", "page.behaviour", R.string.toolsui_term_settings_label, Integer.valueOf(R.string.toolsui_term_settings_sub), AbstractC4716i03.g(Integer.valueOf(R.string.toolsui_term_settings_title)), tq117, TK.m("terminal", "termux", "commands"), null, null, EnumC4949ix0.X, 896);
+        C0556Fi1.y(c0556Fi1, "typing.human", "page.typing", R.string.settings_core_adv_typing_human_label, Integer.valueOf(R.string.settings_core_adv_typing_human_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_adv_typing_title)), null, TK.m("realistic", "human typing", "insaan jaisi"), "realistic_typing", null, EnumC4949ix0.Y, 800);
+        C0556Fi1.y(c0556Fi1, "typing.speed", "page.typing", R.string.settings_core_adv_typing_speed, null, null, null, TK.m("speed", "fast", "slow", "tez", "dheere"), "typing_speed", null, null, 1848);
+        C0556Fi1.y(c0556Fi1, "typing.coding", "page.typing", R.string.settings_core_adv_typing_coding_label, Integer.valueOf(R.string.settings_core_adv_typing_coding_sub), null, null, TK.m("coding", "code typing"), null, null, EnumC4949ix0.Z, 944);
+        C0556Fi1.y(c0556Fi1, "guardian.on", "page.guardian", R.string.settings_voice_guardian_on, null, null, null, TK.m("guardian on", "voice id"), "voice_guardian", null, null, 1848);
+        C0556Fi1.y(c0556Fi1, "guardian.away", "page.guardian", R.string.settings_voice_guardian_away, null, null, null, TK.m("guard mode", "away", "unknown voice", "anjaan awaaz"), "listen_mode", null, null, 1848);
+        C0556Fi1.y(c0556Fi1, "face_lock.inside", "page.face_lock", R.string.settings_safety_flset_inside_title, Integer.valueOf(R.string.settings_safety_flset_inside_subtitle), null, null, TK.m("lock settings", "lock chat", "lock memories"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "face_lock.app_lock", "page.face_lock", R.string.settings_safety_flset_app_lock, Integer.valueOf(R.string.settings_safety_flset_app_lock_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_flset_apps_title)), null, TK.m("app lock", "whatsapp lock", "gallery lock", "lock apps"), null, null, null, 1952);
+        C0556Fi1.y(c0556Fi1, "face_lock.liveness", "page.face_lock", R.string.settings_safety_flset_liveness, Integer.valueOf(R.string.settings_safety_flset_liveness_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_flset_how_title)), null, TK.m("head turn", "sar ghumao", "liveness"), null, null, null, 1952);
+        C0556Fi1.y(c0556Fi1, "face_lock.relock", "page.face_lock", R.string.settings_safety_flset_ask_again, null, null, null, TK.m("relock", "kitni der", "every time", "minute"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "app_lock.switch", "page.app_lock", R.string.settings_safety_applock_switch, Integer.valueOf(R.string.settings_safety_applock_switch_sub), null, null, TK.m("app lock on", "app lock off", "lock chalu", "lock band"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "app_lock.ways", "page.app_lock", R.string.settings_safety_applock_ways_title, Integer.valueOf(R.string.settings_safety_applock_ways_sub), null, null, TK.m("fingerprint", "finger", "awaaz se kholo", "voice unlock", "face unlock", "change pin", "pin badlo"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "app_lock.relock", "page.app_lock", R.string.settings_safety_applock_relock_title, null, null, null, TK.m("relock", "kitni der baad lock", "auto lock", "grace"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "app_lock.voice_mode", "page.app_lock", R.string.settings_safety_applock_vmode_title, Integer.valueOf(R.string.settings_safety_applock_vmode_sub), null, null, TK.m("lock pe awaaz", "hey maya locked", "sirf meri awaaz", "wake word lock"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "app_lock.shots", "page.app_lock", R.string.settings_safety_applock_shots, Integer.valueOf(R.string.settings_safety_applock_shots_sub), null, null, TK.m("screenshot", "screen shot", "recents", "flag secure"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "app_lock.hide_content", "page.app_lock", R.string.settings_safety_applock_hide, Integer.valueOf(R.string.settings_safety_applock_hide_sub), null, null, TK.m("notification", "notification chhupao", "lock screen notification", "content chhupao"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "face_lock.intruder_photos", "page.face_lock", R.string.settings_safety_flset_intruder_photos, Integer.valueOf(R.string.settings_safety_flset_intruder_photos_sub), null, null, TK.m("intruder", "photo", "selfie"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "face_lock.touch_guard_face", "page.face_lock", R.string.settings_safety_ffeat_tg_face, null, AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_ffeat_tg_title)), tq19, null, null, null, null, 1992);
+        C0556Fi1.y(c0556Fi1, "face_lock.guard_mode", "page.face_lock", R.string.settings_safety_ffeat_vg_title, Integer.valueOf(R.string.settings_safety_ffeat_vg_subtitle), null, tq17, AbstractC4716i03.g("guard mode"), null, null, null, 1936);
+        C0556Fi1.y(c0556Fi1, "face_lock.guard_face", "page.face_lock", R.string.settings_safety_ffeat_vg_face, null, null, tq17, null, null, null, null, 2008);
+        C0556Fi1.y(c0556Fi1, "face_lock.guard_photo", "page.face_lock", R.string.settings_safety_ffeat_vg_photo, null, null, tq17, null, null, null, null, 2008);
+        C0556Fi1.y(c0556Fi1, "face_lock.morning_hello", "page.face_lock", R.string.settings_safety_ffeat_hello_on, Integer.valueOf(R.string.settings_safety_ffeat_hello_subtitle), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_ffeat_hello_title)), null, TK.m("good morning", "subah", "greeting", "morning"), null, null, null, 1952);
+        C0556Fi1.y(c0556Fi1, "face_lock.greet", "page.face_lock", R.string.settings_safety_ffeat_greet_on, null, null, null, TK.m("hello", "greet", "app kholte hi"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "face_lock.hello_talk", "page.face_lock", R.string.settings_safety_ffeat_hello_talk, null, null, null, TK.m("baat shuru", "conversation"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "face_lock.watchman", "page.face_lock", R.string.settings_safety_ffeat_watch_title, Integer.valueOf(R.string.settings_safety_ffeat_watch_subtitle), null, null, TK.m("watchman", "darwaza", "door", "kaun aaya", "chowkidar"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "face_lock.watch_telegram", "page.face_lock", R.string.settings_safety_ffeat_watch_tg, null, null, null, AbstractC4716i03.g("telegram"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "face_lock.watch_known", "page.face_lock", R.string.settings_safety_ffeat_watch_known, null, null, null, null, null, null, null, 2040);
+        C0556Fi1.y(c0556Fi1, "face_lock.watch_stranger", "page.face_lock", R.string.settings_safety_ffeat_watch_stranger_say, null, null, null, TK.m("anjaan", "stranger"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "face_lock.gallery", "page.face_lock", R.string.settings_safety_ffeat_gallery_title, null, null, tq116, TK.m("photos", "gallery", "find people"), null, null, null, 1944);
+        C0556Fi1.y(c0556Fi1, "sos.country_code", "page.sos", R.string.settings_safety_sos_country_code, null, null, null, TK.m("country code", "+91", "desh"), "country_code", null, null, 1848);
+        C0556Fi1.y(c0556Fi1, "sos.contacts", "page.sos", R.string.settings_safety_sos_contacts_title, null, null, tq119, TK.m("emergency contacts", "favourite", "favorite", "contacts"), "sos_contacts", null, null, 1816);
+        C0556Fi1.y(c0556Fi1, "touch_guard.enable", "page.touch_guard", R.string.settings_safety_touchguard_enable_label, Integer.valueOf(R.string.settings_safety_touchguard_subtitle), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_touchguard_title)), null, TK.m("touch guard on", "guard"), null, null, null, 1952);
+        C0556Fi1.y(c0556Fi1, "touch_guard.arm", "page.touch_guard", R.string.settings_safety_touchguard_arm_label, null, null, null, TK.m("arm", "guard on karo"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "touch_guard.god_mode", "page.touch_guard", R.string.settings_safety_touchguard_godmode_title, Integer.valueOf(R.string.settings_safety_touchguard_godmode_subtitle), null, null, TK.m("god mode", "sabse sakht"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "touch_guard.off", "page.touch_guard", R.string.settings_safety_touchguard_off_title, Integer.valueOf(R.string.settings_safety_touchguard_off_subtitle), null, null, TK.m("disarm", "band kaise"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "touch_guard.voice", "page.touch_guard", R.string.settings_safety_touchguard_voice_label, null, null, null, AbstractC4716i03.g("voice disarm"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "touch_guard.open_disarm", "page.touch_guard", R.string.settings_safety_touchguard_open_disarm_label, null, null, null, null, null, null, null, 2040);
+        C0556Fi1.y(c0556Fi1, "touch_guard.on_touch", "page.touch_guard", R.string.settings_safety_touchguard_touch_title, Integer.valueOf(R.string.settings_safety_touchguard_touch_subtitle), null, null, TK.m("siren", "photo", "warning"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "touch_guard.warn_first", "page.touch_guard", R.string.settings_safety_touchguard_warn_first_label, null, null, null, AbstractC4716i03.g("warning"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "touch_guard.relock", "page.touch_guard", R.string.settings_safety_touchguard_relock_label, null, null, null, null, null, null, null, 2040);
+        C0556Fi1.y(c0556Fi1, "touch_guard.torch", "page.touch_guard", R.string.settings_safety_touchguard_torch_label, null, null, null, TK.m("torch", "flash", "blink"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "touch_guard.alert", "page.touch_guard", R.string.settings_core_search_t_tg_alert, null, AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_touchguard_alert_label)), null, TK.m("sos message", "location bhejo"), null, null, null, 1960);
+        C0556Fi1.y(c0556Fi1, "touch_guard.detect", "page.touch_guard", R.string.settings_safety_touchguard_detect_title, Integer.valueOf(R.string.settings_safety_touchguard_detect_subtitle), null, null, null, null, null, null, 2032);
+        C0556Fi1.y(c0556Fi1, "touch_guard.unplug", "page.touch_guard", R.string.settings_safety_touchguard_unplug_label, null, null, null, TK.m("charger", "unplug"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "touch_guard.stealth", "page.touch_guard", R.string.settings_safety_touchguard_stealth_label, null, null, null, TK.m("stealth", "silent"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "touch_guard.log", "page.touch_guard", R.string.settings_safety_touchguard_log_title, null, null, null, TK.m("log", "kisne chhua", "history"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "screen_lock.wake_screen", "page.screen_lock", R.string.settings_core_adv_wake_screen_label, Integer.valueOf(R.string.settings_core_adv_wake_screen_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_core_adv_wake_screen_title)), null, TK.m("screen jagao", "wake screen", "screen on"), null, null, null, 1952);
+        C0556Fi1.y(c0556Fi1, "screenlock.let", "page.lock_credentials", R.string.settings_safety_screenlock_let_label, Integer.valueOf(R.string.settings_safety_screenlock_unlock_subtitle), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_screenlock_unlock_title)), null, TK.m("unlock", "khud unlock"), "screen_lock", null, null, 1824);
+        C0556Fi1.y(c0556Fi1, "screenlock.pattern", "page.lock_credentials", R.string.settings_safety_screenlock_pattern_title, null, null, null, AbstractC4716i03.g("pattern"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "screenlock.pin", "page.lock_credentials", R.string.settings_safety_screenlock_pin_title, null, null, null, TK.m("pin", "password"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "screenlock.test", "page.lock_credentials", R.string.settings_safety_screenlock_test_title, Integer.valueOf(R.string.settings_safety_screenlock_test_subtitle), null, null, null, null, null, null, 2032);
+        C0556Fi1.y(c0556Fi1, "screenlock.swipe", "page.lock_credentials", R.string.settings_safety_screenlock_swipe_title, Integer.valueOf(R.string.settings_safety_screenlock_swipe_subtitle), null, null, AbstractC4716i03.g("swipe"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "screenlock.tuning", "page.lock_credentials", R.string.settings_safety_screenlock_tuning_title, Integer.valueOf(R.string.settings_safety_screenlock_tuning_subtitle), null, null, TK.m("fine tuning", "grid"), null, null, null, 1968);
+        C0556Fi1.y(c0556Fi1, "screenlock.dots", "page.lock_credentials", R.string.settings_safety_screenlock_dots_title, Integer.valueOf(R.string.settings_safety_screenlock_dots_subtitle), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_screenlock_read_pos_label)), null, null, null, null, null, 2016);
+        C0556Fi1.y(c0556Fi1, "events.master", "page.events", R.string.settings_safety_triggers_master_label, Integer.valueOf(R.string.settings_safety_triggers_master_sub), AbstractC4716i03.g(Integer.valueOf(R.string.settings_safety_triggers_title)), null, TK.m("announcements", "khud batao"), null, null, null, 1952);
+        C0556Fi1.y(c0556Fi1, "events.asleep", "page.events", R.string.settings_safety_triggers_asleep_label, null, null, null, null, null, null, null, 2040);
+        C0556Fi1.y(c0556Fi1, "events.silent", "page.events", R.string.settings_safety_triggers_silent_label, null, null, null, TK.m("silent", "dnd", "do not disturb"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "a11y.battery", "menu.accessibility", R.string.a11y_row_battery_title, Integer.valueOf(R.string.a11y_row_battery_sub), null, tq15, TK.m("battery optimisation", "optimize", "background"), null, null, null, 1936);
+        C0556Fi1.y(c0556Fi1, "a11y.autostart", "menu.accessibility", R.string.a11y_row_autostart_title, Integer.valueOf(R.string.a11y_row_autostart_sub), null, tq15, TK.m("autostart", "auto start", "xiaomi", "oppo", "vivo", "realme"), null, null, null, 1936);
+        C0556Fi1.y(c0556Fi1, "a11y.restricted", "menu.accessibility", R.string.a11y_row_restricted_title, null, null, null, TK.m("restricted", "grey", "allow restricted settings"), null, null, null, 1976);
+        C0556Fi1.y(c0556Fi1, "about.ui_language", "menu.about", R.string.settings_core_ui_language_title, null, null, tq123, TK.m("app language", "ui language", "screen ki bhasha", "app ki bhasha", "display language"), null, null, null, 1944);
+        C0556Fi1.y(c0556Fi1, "about.licences", "menu.about", R.string.settings_core_oss_title, Integer.valueOf(R.string.settings_core_oss_sub), null, tq113, TK.m("open source", "licences", "credits"), null, null, null, 1936);
+        c0556Fi1.b(TK.m("browser", "internet", "website", "chrome", "web", "site kholo"));
+        c0556Fi1.z("system.accessibility", R.string.settings_core_search_sys_accessibility, EnumC2204Ve2.N, tq120, TK.m("accessibility", "accessibility service", "phone accessibility", "a11y"));
+        c0556Fi1.z("system.battery", R.string.settings_core_search_sys_battery, EnumC2204Ve2.O, tq15, TK.m("battery optimisation", "battery optimization", "unrestricted", "background", "optimize", "doze"));
+        c0556Fi1.z("system.notification_access", R.string.settings_core_search_sys_notification_access, EnumC2204Ve2.P, tq121, TK.m("notification access", "notification listener", "notifications padhna"));
+        c0556Fi1.z("system.overlay", R.string.settings_core_search_sys_overlay, EnumC2204Ve2.Q, tq127, TK.m("overlay", "draw over", "display over other apps", "upar dikhana", "appear on top"));
+        c0556Fi1.z("system.app_info", R.string.settings_core_search_sys_app_info, EnumC2204Ve2.R, tq126, TK.m("microphone", "mic", "mic permission", "camera permission", "app info", "permissions", "storage"));
+        c0556Fi1.z("system.assistant", R.string.settings_core_search_sys_assistant, EnumC2204Ve2.S, tq1, TK.m("default assistant", "assistant app", "digital assistant", "google assistant", "power button", "home button"));
+        c0556Fi1.z("system.app_notifications", R.string.settings_core_search_sys_app_notifications, EnumC2204Ve2.T, tq121, TK.m("notifications", "notification", "app notifications", "suchna", "notification band"));
+    }
+
+    public static AU1 d(String str) {
+        return (AU1) ((Map) b.getValue()).get(str);
+    }
+}

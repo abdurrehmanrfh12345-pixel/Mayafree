@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="shell_yaad_card_fields">
+        <item>Name</item>
+        <item>Phone</item>
+        <item>Email</item>
+        <item>Birthday</item>
+        <item>Gender</item>
+        <item>City</item>
+        <item>Address</item>
+        <item>Education</item>
+        <item>Current company</item>
+        <item>Current role</item>
+        <item>Total experience</item>
+        <item>Work history</item>
+        <item>Skills</item>
+        <item>Certificates</item>
+        <item>Projects</item>
+        <item>Current salary</item>
+        <item>Expected salary</item>
+        <item>Notice period</item>
+        <item>Languages</item>
+        <item>Family</item>
+        <item>Likes</item>
+        <item>LinkedIn</item>
+        <item>Website</item>
+        <item>Aadhaar</item>
+        <item>PAN</item>
+        <item>Bank account</item>
+        <item>Passport</item>
+    </array>
+</resources>

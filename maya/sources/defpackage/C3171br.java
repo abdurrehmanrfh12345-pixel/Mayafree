@@ -1,0 +1,56 @@
+package defpackage;
+
+/* renamed from: br, reason: case insensitive filesystem */
+/* loaded from: classes.dex */
+public final class C3171br extends AbstractC5016jD0 implements InterfaceC0439Ef0 {
+    public final /* synthetic */ int O = 0;
+    public final /* synthetic */ boolean P;
+    public final /* synthetic */ Object Q;
+    public final /* synthetic */ Object R;
+    public final /* synthetic */ Object S;
+    public final /* synthetic */ Object T;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C3171br(C4021fF c4021fF, boolean z, InterfaceC1367Nd1 interfaceC1367Nd1, InterfaceC1367Nd1 interfaceC1367Nd12, InterfaceC1367Nd1 interfaceC1367Nd13) {
+        super(0);
+        this.Q = c4021fF;
+        this.P = z;
+        this.R = interfaceC1367Nd1;
+        this.S = interfaceC1367Nd12;
+        this.T = interfaceC1367Nd13;
+    }
+
+    @Override // defpackage.InterfaceC0439Ef0
+    public final Object a() {
+        InterfaceC0439Ef0 interfaceC0439Ef0;
+        switch (this.O) {
+            case 0:
+                C6013nC0 c6013nC0 = AbstractC4925ir.a;
+                InterfaceC1367Nd1 interfaceC1367Nd1 = (InterfaceC1367Nd1) this.R;
+                String str = (String) interfaceC1367Nd1.getValue();
+                InterfaceC1367Nd1 interfaceC1367Nd12 = (InterfaceC1367Nd1) this.S;
+                ((InterfaceC1367Nd1) this.T).setValue(new C1727Qp1(str, (String) interfaceC1367Nd12.getValue()));
+                ((InterfaceC0959Jf0) this.Q).j(this.P ? "admin" : (String) interfaceC1367Nd1.getValue(), (String) interfaceC1367Nd12.getValue());
+                return C0589Fq2.a;
+            default:
+                if (this.P) {
+                    KX2.d((InterfaceC7329sT) this.Q, null, 0, new C6085nU0((C5218k10) this.T, null), 3);
+                } else if (TX2.b((String) this.R, "whiteboard")) {
+                    L7.c((InterfaceC7329sT) this.Q, (C5218k10) this.T, (C5129jf1) this.S, (String) this.R);
+                } else if (!TX2.b((String) this.R, "chess") || (interfaceC0439Ef0 = AbstractC8106vZ2.a) == null || !((Boolean) interfaceC0439Ef0.a()).booleanValue()) {
+                    ((C5129jf1) this.S).k();
+                }
+                return C0589Fq2.a;
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C3171br(InterfaceC7329sT interfaceC7329sT, C5218k10 c5218k10, C5129jf1 c5129jf1, String str, boolean z) {
+        super(0);
+        this.P = z;
+        this.Q = interfaceC7329sT;
+        this.R = str;
+        this.S = c5129jf1;
+        this.T = c5218k10;
+    }
+}

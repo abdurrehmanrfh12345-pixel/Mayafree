@@ -1,0 +1,31 @@
+package defpackage;
+
+import android.content.Context;
+
+/* renamed from: d80, reason: case insensitive filesystem */
+/* loaded from: classes.dex */
+public final class C3493d80 extends AbstractC8122vd2 implements InterfaceC0959Jf0 {
+    public final /* synthetic */ Context R;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C3493d80(Context context, CS cs) {
+        super(2, cs);
+        this.R = context;
+    }
+
+    @Override // defpackage.InterfaceC0959Jf0
+    public final Object j(Object obj, Object obj2) {
+        return ((C3493d80) r((CS) obj2, (InterfaceC7329sT) obj)).u(C0589Fq2.a);
+    }
+
+    @Override // defpackage.AbstractC8163vo
+    public final CS r(CS cs, Object obj) {
+        return new C3493d80(this.R, cs);
+    }
+
+    @Override // defpackage.AbstractC8163vo
+    public final Object u(Object obj) {
+        LX2.c(obj);
+        return D70.m.b(this.R);
+    }
+}

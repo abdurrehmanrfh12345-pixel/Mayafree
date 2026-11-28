@@ -1,0 +1,24 @@
+package defpackage;
+
+/* loaded from: classes.dex */
+public final class O42 extends DS {
+    public P42 Q;
+    public Object R;
+    public A42 S;
+    public /* synthetic */ Object T;
+    public final /* synthetic */ P42 U;
+    public int V;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public O42(P42 p42, CS cs) {
+        super(cs);
+        this.U = p42;
+    }
+
+    @Override // defpackage.AbstractC8163vo
+    public final Object u(Object obj) {
+        this.T = obj;
+        this.V |= Integer.MIN_VALUE;
+        return this.U.v(this);
+    }
+}
