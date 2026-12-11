@@ -2,7 +2,10 @@
 <resources>
     <string name="plugins_title">Plugin</string>
     <string name="plugins_install">Cài đặt plugin</string>
-    <string name="plugins_installing">Đang cài đặt…</string>
+    <string name="plugins_installing">
+    <string name="plugins_install_github">Cài đặt từ GitHub</string>
+    <string name="plugins_install_github_hint">Dán kho hoặc liên kết. Ví dụ: owner/repo · owner/repo@v1.2.0 · github.com/owner/repo/tree/main/plugins/myplugin · bất kỳ liên kết https nào đến zip plugin. Nếu một kho chứa nhiều plugin thì tất cả sẽ được cài.</string>
+    <string name="plugins_install_github_nothing">Không tìm thấy plugin nào tại địa chỉ đó.</string>Đang cài đặt…</string>
     <string name="plugins_empty">Chưa có plugin nào</string>
     <string name="plugins_empty_sub">Cài tệp zip plugin để thêm kỹ năng mà Mika có thể đọc. Plugin chỉ có kỹ năng chỉ là văn bản và không đọc được dữ liệu của bạn. Plugin có công cụ script hoặc viết lại lời nhắc sẽ chạy script dưới danh nghĩa Mika, nên có thể đọc cuộc trò chuyện, bộ nhớ và khóa mô hình của bạn, đồng thời thay đổi dữ liệu và cài đặt của Mika. Chỉ cài plugin bạn tin tưởng.</string>
     <string name="plugins_enabled">Đã bật</string>

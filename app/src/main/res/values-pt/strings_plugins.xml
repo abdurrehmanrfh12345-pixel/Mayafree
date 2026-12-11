@@ -2,7 +2,10 @@
 <resources>
     <string name="plugins_title">Plugins</string>
     <string name="plugins_install">Instalar plugin</string>
-    <string name="plugins_installing">Instalando…</string>
+    <string name="plugins_installing">
+    <string name="plugins_install_github">Instalar do GitHub</string>
+    <string name="plugins_install_github_hint">Cole um repositório ou link. Exemplos: owner/repo · owner/repo@v1.2.0 · github.com/owner/repo/tree/main/plugins/myplugin · qualquer link https para um zip de plugin. Se um repositório tiver vários plugins, todos serão instalados.</string>
+    <string name="plugins_install_github_nothing">Nenhum plugin encontrado nesse endereço.</string>Instalando…</string>
     <string name="plugins_empty">Ainda não há plugins</string>
     <string name="plugins_empty_sub">Instale um zip de plugin para adicionar habilidades que o Mika pode ler. Um plugin só com habilidades é apenas texto e não pode ler seus dados. Um plugin com ferramentas de script ou que reescreve o prompt executa seus scripts como o Mika, então pode ler suas conversas, memória e chaves de modelo, e alterar os dados e configurações do Mika. Instale apenas plugins em que você confia.</string>
     <string name="plugins_enabled">Ativado</string>

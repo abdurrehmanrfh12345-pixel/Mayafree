@@ -2,7 +2,10 @@
 <resources>
     <string name="plugins_title">插件</string>
     <string name="plugins_install">安装插件</string>
-    <string name="plugins_installing">正在安装…</string>
+    <string name="plugins_installing">
+    <string name="plugins_install_github">从 GitHub 安装</string>
+    <string name="plugins_install_github_hint">粘贴仓库或链接。示例：owner/repo · owner/repo@v1.2.0 · github.com/owner/repo/tree/main/plugins/myplugin · 任何指向插件 zip 的 https 链接。一个仓库里有多个插件时会全部安装。</string>
+    <string name="plugins_install_github_nothing">在该地址没有找到插件。</string>正在安装…</string>
     <string name="plugins_empty">还没有插件</string>
     <string name="plugins_empty_sub">安装插件 zip 可以给 Mika 增加它能读的技能。只带技能的插件只是文字，读不到你的数据；带脚本工具或会改写提示词的插件，脚本以 Mika 的身份运行，能读到对话、记忆和模型密钥，也能改动 Mika 的数据和设置。只装你信得过的插件。</string>
     <string name="plugins_enabled">已启用</string>

@@ -80,11 +80,7 @@ internal object Unpack {
         ZipOutputStream(zip.outputStream().buffered()).use { out ->
             for (file in files) {
                 val name = file.relativeTo(root).invariantSeparatorsPath
-                val entry = ZipEntry(name)
-                if (file.canExecute()) {
-                    entry.setUnixMode(0b111_101_101) // 0755, honoured by PluginInstaller
-                }
-                out.putNextEntry(entry)
+                out.putNextEntry(ZipEntry(name))
                 file.inputStream().use { input -> input.copyTo(out, 64 * 1024) }
                 out.closeEntry()
             }
