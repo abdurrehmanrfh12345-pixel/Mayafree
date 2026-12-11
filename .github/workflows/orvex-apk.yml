@@ -1,0 +1,68 @@
+name: ORVEX AI APK
+
+# Build the ORVEX AI debug APK on demand (Actions › ORVEX AI APK › Run workflow)
+# or on every push to main. The APK is in the "ORVEX-AI-<sha>" artifact.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    name: Build and upload ORVEX AI APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: "platform-tools platforms;android-36 build-tools;35.0.0"
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-provider: basic
+      - name: Unit tests and debug APK
+        run: ./gradlew :app:testDebugUnitTest :app:assembleDebug --stacktrace
+      - name: Prepare download
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist/apk
+          apk_name="ORVEX-AI-${GITHUB_SHA::7}.apk"
+          cp app/build/outputs/apk/debug/app-debug.apk "dist/apk/${apk_name}"
+          (cd dist/apk && sha256sum *.apk > SHA256SUMS.txt)
+          {
+            printf '%s\n' '## ORVEX AI APK'
+            printf '%s\n' 'Download the ORVEX-AI artifact below, unzip it, and install the APK on your phone.'
+            printf '%s\n' 'Package: com.wangzan101.mika. If a Mika build is already installed, uninstall it first.'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: ORVEX-AI-${{ github.sha }}
+          path: dist/apk/
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
+      - name: Upload test reports on failure
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ORVEX-AI-test-results-${{ github.sha }}
+          path: |
+            app/build/test-results/testDebugUnitTest/
+            app/build/reports/tests/testDebugUnitTest/
+          if-no-files-found: ignore
+          retention-days: 7
