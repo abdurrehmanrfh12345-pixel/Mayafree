@@ -2,10 +2,10 @@
 <resources>
     <string name="plugins_title">Eklentiler</string>
     <string name="plugins_install">Eklenti yükle</string>
-    <string name="plugins_installing">
-    <string name="plugins_install_github">GitHub'dan yükle</string>
-    <string name="plugins_install_github_hint">Depo veya bağlantı yapıştır. Örnekler: owner/repo · owner/repo@v1.2.0 · github.com/owner/repo/tree/main/plugins/myplugin · eklenti zip'ine giden herhangi bir https bağlantısı. Bir depoda birden çok eklenti varsa hepsi yüklenir.</string>
-    <string name="plugins_install_github_nothing">Bu adreste eklenti bulunamadı.</string>Yükleniyor…</string>
+    <string name="plugins_installing">Yükleniyor…</string>
+    <string name="plugins_install_github">GitHub\'dan yükle</string>
+    <string name="plugins_install_github_hint">Depo veya bağlantı yapıştır. Örnekler: owner/repo · owner/repo@v1.2.0 · github.com/owner/repo/tree/main/plugins/myplugin · eklenti zip\'ine giden herhangi bir https bağlantısı. Bir depoda birden çok eklenti varsa hepsi yüklenir.</string>
+    <string name="plugins_install_github_nothing">Bu adreste eklenti bulunamadı.</string>
     <string name="plugins_empty">Henüz eklenti yok</string>
     <string name="plugins_empty_sub">Mika\'nın okuyabileceği beceriler eklemek için bir eklenti zip\'i yükleyin. Yalnızca beceri içeren bir eklenti sadece metindir ve verilerinizi okuyamaz. Betik araçları olan veya istemi yeniden yazan bir eklenti betiklerini Mika olarak çalıştırır; bu yüzden konuşmalarınızı, belleğinizi ve model anahtarlarınızı okuyabilir, Mika\'nın verilerini ve ayarlarını değiştirebilir. Yalnızca güvendiğiniz eklentileri yükleyin.</string>
     <string name="plugins_enabled">Etkin</string>

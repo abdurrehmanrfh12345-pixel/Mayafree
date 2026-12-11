@@ -2,10 +2,10 @@
 <resources>
     <string name="plugins_title">플러그인</string>
     <string name="plugins_install">플러그인 설치</string>
-    <string name="plugins_installing">
+    <string name="plugins_installing">설치 중…</string>
     <string name="plugins_install_github">GitHub에서 설치</string>
     <string name="plugins_install_github_hint">저장소나 링크를 붙여넣으세요. 예: owner/repo · owner/repo@v1.2.0 · github.com/owner/repo/tree/main/plugins/myplugin · 플러그인 zip을 가리키는 https 링크라면 무엇이든. 저장소에 여러 플러그인이 있으면 모두 설치됩니다.</string>
-    <string name="plugins_install_github_nothing">그 주소에서 플러그인을 찾을 수 없습니다.</string>설치 중…</string>
+    <string name="plugins_install_github_nothing">그 주소에서 플러그인을 찾을 수 없습니다.</string>
     <string name="plugins_empty">아직 플러그인이 없습니다</string>
     <string name="plugins_empty_sub">플러그인 zip을 설치하면 Mika가 읽을 수 있는 스킬을 추가할 수 있습니다. 스킬만 있는 플러그인은 텍스트일 뿐이라 데이터를 읽을 수 없습니다. 스크립트 도구나 프롬프트 재작성이 있는 플러그인은 스크립트가 Mika로 실행되므로 대화, 메모리, 모델 키를 읽고 Mika의 데이터와 설정을 바꿀 수 있습니다. 신뢰하는 플러그인만 설치하세요.</string>
     <string name="plugins_enabled">사용 중</string>
