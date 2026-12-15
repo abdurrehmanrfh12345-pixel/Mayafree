@@ -73,7 +73,7 @@ class NayraVoiceEngine(context: Context) {
         val interp = vad ?: return 0f
         return try {
             val inX = arrayOf(frame512)
-            val inputs = HashMap<Int, Any>()
+            val inputs = arrayOfNulls<Any>(3)
             val outputs = HashMap<Int, Any>()
 
             val stateType = interp.getInputTensor(1).dataType()
