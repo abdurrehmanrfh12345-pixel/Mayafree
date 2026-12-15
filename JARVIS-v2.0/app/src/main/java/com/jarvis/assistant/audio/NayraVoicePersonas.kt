@@ -2,7 +2,7 @@ package com.jarvis.assistant.audio
 
 /**
  * NAYRA voice persona library — sourced from Maya's 43 voice presets, now bundled in
- * `assets/voices/*.ogg` (venom ×17, maya ×13, friday ×13). Star-themed names.
+ * `assets/voices` OGG files (venom ×17, maya ×13, friday ×13). Star-themed names.
  *
  * These are selectable voice identities for NAYRA. Wire into the persona/voice UI and
  * play the matching .ogg as the persona's signature sound.

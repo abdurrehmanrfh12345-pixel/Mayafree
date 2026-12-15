@@ -11,7 +11,7 @@ import java.io.File
  * voice pipeline:
  *
  *  1. Silero VAD  (guardian/silero_vad.tflite)  — WORKING: 16 kHz mono PCM -> speech prob
- *  2. Wake-word   (wakeword/*)                  — SCAFFOLD: mel -> embedding -> stage2 -> hey/wake
+ *  2. Wake-word   (wakeword folder)             — SCAFFOLD: mel -> embedding -> stage2 -> hey/wake
  *
  * The wake-word preprocessing (mel-spectrogram params, frame size, classifier wiring) is
  * verified at runtime via [logTensorInfo]. Until those shapes are confirmed against the
