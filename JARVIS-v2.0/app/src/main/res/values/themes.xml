@@ -199,8 +199,6 @@
         <!-- NAYRA typography: Inter (from Maya assets) as the default face -->
         <item name="android:fontFamily">@font/inter_regular</item>
         <item name="fontFamily">@font/inter_regular</item>
-        <item name="android:fontFamilyMedium">@font/inter_medium</item>
-        <item name="android:fontFamilyBold">@font/inter_bold</item>
     </style>
 
     <!-- 6. CUSTOM LIGHT - LIQUID GLASS -->
