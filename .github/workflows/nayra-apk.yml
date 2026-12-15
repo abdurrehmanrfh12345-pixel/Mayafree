@@ -4,6 +4,10 @@ name: Nayra APK
 # or on demand (Actions › Nayra APK › Run workflow). APK is in the "Nayra-<sha>" artifact.
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - 'JARVIS-v2.0/**'
+      - '.github/workflows/nayra-apk.yml'
   push:
     branches: [main]
     paths:
