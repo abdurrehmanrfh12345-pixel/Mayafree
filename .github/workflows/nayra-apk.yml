@@ -1,0 +1,78 @@
+name: Nayra APK
+
+# Build the Nayra/JARVIS debug APK. Runs when JARVIS-v2.0/ changes land on main
+# or on demand (Actions › Nayra APK › Run workflow). APK is in the "Nayra-<sha>" artifact.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'JARVIS-v2.0/**'
+      - '.github/workflows/nayra-apk.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    name: Build and upload Nayra APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: JARVIS-v2.0
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: "platform-tools platforms;android-34 build-tools;34.0.0"
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-provider: basic
+      - name: Unit tests and debug APK
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          ./gradlew :app:testDebugUnitTest :app:assembleDebug --stacktrace
+      - name: Prepare download
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd ..
+          mkdir -p dist/apk
+          apk_name="Nayra-${GITHUB_SHA::7}.apk"
+          cp JARVIS-v2.0/app/build/outputs/apk/debug/app-debug.apk "dist/apk/${apk_name}"
+          (cd dist/apk && sha256sum *.apk > SHA256SUMS.txt)
+          {
+            printf '%s\n' '## Nayra (JARVIS) APK'
+            printf '%s\n' 'Download the Nayra artifact below, unzip it, and install the APK on your phone.'
+            printf '%s\n' 'Package: com.jarvis.assistant. Add your Gemini API key in Settings after install.'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: Nayra-${{ github.sha }}
+          path: dist/apk/
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
+      - name: Upload test reports on failure
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: Nayra-test-results-${{ github.sha }}
+          path: |
+            JARVIS-v2.0/app/build/test-results/testDebugUnitTest/
+            JARVIS-v2.0/app/build/reports/tests/testDebugUnitTest/
+          if-no-files-found: ignore
+          retention-days: 7
